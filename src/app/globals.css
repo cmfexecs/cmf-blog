@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #050505;
+  --color-fg: #ffffff;
+  --color-gold: #d9bd32;
+  --color-teal: #4ebf96;
+  --color-muted: #a3a3ad;
+  --color-border: rgba(217, 189, 50, 0.35);
+  --color-panel: #0d0d0d;
+  --color-panel-2: #121212;
+}
+
+@theme inline {
+  --color-bg: var(--color-bg);
+  --color-fg: var(--color-fg);
+  --color-gold: var(--color-gold);
+  --color-teal: var(--color-teal);
+  --color-muted: var(--color-muted);
+  --color-border: var(--color-border);
+  --color-panel: var(--color-panel);
+  --color-panel-2: var(--color-panel-2);
+  --font-sans: Helvetica, Arial, sans-serif;
+  --font-heading: Impact, sans-serif;
+  --font-body: Helvetica, Arial, sans-serif;
+}
+
+html {
+  background: var(--color-bg);
+}
+
+body {
+  color: var(--color-fg);
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: var(--color-bg);
+  background-image: linear-gradient(
+      180deg,
+      rgba(5, 5, 5, 0.35) 0%,
+      rgba(5, 5, 5, 0.55) 60%,
+      rgba(5, 5, 5, 0.85) 100%
+    ),
+    url("/background-image.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.text-glow {
+  text-shadow: 0 0 24px rgba(217, 189, 50, 0.35);
+}
+
+.panel {
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+}
+
+.prose-cmf {
+  color: var(--color-fg);
+}
+
+.prose-cmf h1,
+.prose-cmf h2,
+.prose-cmf h3 {
+  color: var(--color-fg);
+  font-weight: 300;
+  letter-spacing: 0.02em;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.prose-cmf h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+}
+
+.prose-cmf h2 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+
+.prose-cmf h3 {
+  font-size: 1.375rem;
+  line-height: 1.3;
+}
+
+.prose-cmf a {
+  color: var(--color-gold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-cmf p {
+  margin: 0 0 1rem;
+}
+
+.prose-cmf ul,
+.prose-cmf ol {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+}
+
+.prose-cmf blockquote {
+  border-left: 2px solid var(--color-gold);
+  color: var(--color-muted);
+  padding-left: 1rem;
+}
+
+.media-video-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.media-video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+[contenteditable][data-placeholder]:empty::before {
+  content: attr(data-placeholder);
+  color: var(--color-muted);
+}
+
+::selection {
+  background: var(--color-gold);
+  color: #050505;
+}
