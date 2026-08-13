@@ -57,6 +57,7 @@ body {
 
 .prose-cmf {
   color: var(--color-fg);
+  white-space: pre-wrap;
 }
 
 .prose-cmf h1,
