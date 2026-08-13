@@ -31,7 +31,7 @@ export default async function EditPostPage({ params }: Props) {
 
   return (
     <div className="flex flex-1 flex-col">
-      <AdminHeader title="Edit Blog Post" />
+      <AdminHeader />
 
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-10">
         <PostForm userId={user.id} initialPost={post} />

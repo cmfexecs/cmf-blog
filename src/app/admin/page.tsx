@@ -23,7 +23,7 @@ export default async function AdminDashboard() {
 
   return (
     <div className="flex flex-1 flex-col">
-      <AdminHeader title="CMF Blog" subtitle={user.email}>
+      <AdminHeader>
         <Link
           href="/admin/new"
           className="rounded border border-gold bg-gold/10 px-3 py-1.5 font-heading text-xs font-semibold uppercase tracking-widest text-gold transition-colors hover:bg-gold hover:text-black"

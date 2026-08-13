@@ -3,12 +3,10 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 type Props = {
-  title: string;
-  subtitle?: string;
   children?: ReactNode;
 };
 
-export function AdminHeader({ title, subtitle, children }: Props) {
+export function AdminHeader({ children }: Props) {
   return (
     <header className="sticky top-0 z-10 bg-black/60 backdrop-blur-sm">
       <div className="mx-auto flex max-w-4xl items-center justify-between px-2 py-0">
@@ -20,16 +18,6 @@ export function AdminHeader({ title, subtitle, children }: Props) {
             height={84}
             className="h-[84px] w-[84px] rounded-full object-contain"
           />
-          <div>
-            <p className="text-glow font-heading text-lg uppercase tracking-[0.3em]">
-              {title}
-            </p>
-            {subtitle && (
-              <p className="font-heading text-xs uppercase tracking-widest text-muted">
-                {subtitle}
-              </p>
-            )}
-          </div>
         </Link>
         <div className="font-heading flex items-center gap-3">
           <a

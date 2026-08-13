@@ -16,7 +16,7 @@ export default async function NewPostPage() {
 
   return (
     <div className="flex flex-1 flex-col">
-      <AdminHeader title="Blog Post" />
+      <AdminHeader />
 
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-10">
         <PostForm userId={user.id} />
