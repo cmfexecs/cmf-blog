@@ -28,7 +28,7 @@ export function SiteHeader() {
             Updates
           </Link>
           <a
-            href="https://chicanomusicfestival.com"
+            href="https://chicanomusicfestival.com/about.html"
             className="hover:text-gold transition-colors"
           >
             Main Site
