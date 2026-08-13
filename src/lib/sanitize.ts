@@ -2,6 +2,7 @@ import sanitizeHtml from "sanitize-html";
 
 const ALLOWED_TAGS = [
   "p",
+  "div",
   "br",
   "b",
   "strong",
